@@ -56,9 +56,9 @@ simulate:
 all:
 	@make -s clean
 	@echo "----------------------------------------"
-	@make -s compile
+	@make -s $(BUILD_DIR)/compilation_done
 	@echo "----------------------------------------"
-	@make -s elaborate TOP=$(TOP)
+	@make -s $(BUILD_DIR)/$(TOP).elaboration_done TOP=$(TOP)
 	@echo "----------------------------------------"
 	@make -s simulate TOP=$(TOP)
 	@echo "----------------------------------------"
