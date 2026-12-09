@@ -10,6 +10,17 @@ module delay;
 
   logic q;
 
+  logic y;
+
+  // always @* begin
+  // always_comb begin
+  //   // if (rst) y = clk & en; else y = 0;
+  //   y = rst ? (clk & en) : 0;
+  // end
+
+  assign y = !rst ? (clk & en) : 0;
+  // always_comb y = rst ? 0 : (clk & en);
+
   always #5ns begin
     clk <= ~clk;
   end
@@ -22,7 +33,7 @@ module delay;
   always @(posedge clk) begin
     if (rst == 1) begin
       q <= 0;
-    end else begin
+    end else if (en) begin
       q <= ~q;
     end
   end
