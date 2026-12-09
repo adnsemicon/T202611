@@ -1,22 +1,26 @@
 [*]
 [*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
-[*] Wed Dec  9 05:46:42 2026
+[*] Wed Dec  9 05:56:58 2026
 [*]
-[dumpfile] "/home/foez/Documents/T202611/build/delay.vcd"
-[dumpfile_mtime] "Wed Dec  9 05:46:37 2026"
-[dumpfile_size] 4054
-[savefile] "/home/foez/Documents/T202611/testbench/delay.gtkw"
+[dumpfile] "../build/delay.vcd"
+[dumpfile_mtime] "Wed Dec  9 05:56:38 2026"
+[dumpfile_size] 3283
+[savefile] "../testbench/delay.gtkw"
 [timestart] 0
 [size] 1280 680
 [pos] -1 -1
-*-17.798994 75000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+*-15.798994 19600 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
 [sst_width] 271
 [signals_width] 102
 [sst_expanded] 1
 [sst_vpaned_height] 185
 @28
-delay.clk1
-@29
-delay.clk2
+delay.clk
+delay.rst
+delay.en
+@201
+-
+@28
+delay.q
 [pattern_trace] 1
 [pattern_trace] 0

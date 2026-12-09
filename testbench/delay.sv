@@ -6,6 +6,7 @@ module delay;
 
   logic clk = 0;
   logic rst = 0;
+  logic en = 0;
 
   logic q;
 
@@ -13,7 +14,12 @@ module delay;
     clk <= ~clk;
   end
 
-  always @ (posedge clk) begin
+  always @(posedge clk) begin
+    en <= $urandom;
+  end
+
+  // YOUR IMPLEMENTATION HERE
+  always @(posedge clk) begin
     if (rst == 1) begin
       q <= 0;
     end else begin
