@@ -40,7 +40,7 @@ $(BUILD_DIR)/compilation_done:
 # Elaborate
 $(BUILD_DIR)/$(TOP).elaboration_done:
 	@make -s $(BUILD_DIR)/compilation_done
-	@cd $(BUILD_DIR) && xelab $(TOP) -s snap_$(TOP) -log $(LOG_DIR)/xelab_$(TOP)_$(shell date +%Y%m%d_%H%M%S).log
+	@cd $(BUILD_DIR) && xelab $(TOP) -debug all -s snap_$(TOP) -log $(LOG_DIR)/xelab_$(TOP)_$(shell date +%Y%m%d_%H%M%S).log
 	@echo -e "$(YA) Elaboration Done for $(TOP)"
 	@touch $(BUILD_DIR)/$(TOP).elaboration_done
 
